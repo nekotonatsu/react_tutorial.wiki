@@ -1,6 +1,12 @@
 Welcome to the react_tutorial wiki!  
 made by [stitch](https://stitch.withgoogle.com) 
  
+## loginPage
+<img width="800" height="625" alt="image" src="https://github.com/user-attachments/assets/fa858f4e-c5da-45f6-a7d3-daa6f12db5b8" />
+
+## makeAccountPage
+<img width="800" height="678" alt="image" src="https://github.com/user-attachments/assets/18cd2017-3ae6-465e-884f-74e5cf93f2ff" />
+
 ## HomePageDesign 
 <img width="800" height="704" alt="image" src="https://github.com/user-attachments/assets/3c3f5003-ea8e-4b07-abcd-d31e0f136536" />
  
