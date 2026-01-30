@@ -1,5 +1,5 @@
 Welcome to the react_tutorial wiki!  
-made by stitch 
+made by [stitch](https://stitch.withgoogle.com) 
  
 ## HomePageDesign 
 <img width="800" height="704" alt="image" src="https://github.com/user-attachments/assets/3c3f5003-ea8e-4b07-abcd-d31e0f136536" />
