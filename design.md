@@ -1,5 +1,7 @@
 Welcome to the react_tutorial wiki!  
-made by [stitch](https://stitch.withgoogle.com) 
+made by [stitch](https://stitch.withgoogle.com)   
+
+デザイン構想のみここから取ってくる、実際のデザインはもっと可愛くする予定
  
 ## loginPage
 <img width="800" height="625" alt="image" src="https://github.com/user-attachments/assets/fa858f4e-c5da-45f6-a7d3-daa6f12db5b8" />
