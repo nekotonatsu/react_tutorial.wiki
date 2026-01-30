@@ -1,4 +1,4 @@
-Welcome to the react_tutorial wiki! 
+Welcome to the react_tutorial wiki!  
 made by stitch 
  
 ## HomePageDesign 
